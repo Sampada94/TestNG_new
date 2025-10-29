@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+  <test name="Addmission">
+    <classes>
+      <class name="Test_suite.Addmission"/>
+       </classes>
+       </test> 
+      
+    <!--    <test name="Placement">
+    <classes>
+      <class name="Test_suite.Placement"/>
+       </classes>
+       </test>  -->
+      
+      
+     <test name="Faculty">
+    <classes>
+      <class name="Test_suite.Faculty"/>
+       </classes>
+       </test> 
+       
+</suite> 
